@@ -1,12 +1,12 @@
 {
-    "version": "0.4.2",
+    "version": "0.5.0",
     "description": "AudioCaptor — portable audio recording application",
     "homepage": "https://github.com/ruslan-rv-ua/AudioCaptor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ruslan-rv-ua/AudioCaptor/releases/download/v0.4.2/AudioCaptor.exe",
-            "hash": "a99f7dc3d25a2c99374195e0635535b4cdece722291c1bbd4838eb960c7b9451"
+            "url": "https://github.com/ruslan-rv-ua/AudioCaptor/releases/download/v0.5.0/AudioCaptor.exe",
+            "hash": "dd552d7be98e349291e585ef888ca3cac8713dc1ed7e2edaac7de6ab3d3b4ea3"
         }
     },
     "bin": "AudioCaptor.exe",
