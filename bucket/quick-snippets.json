@@ -1,5 +1,5 @@
 {
-    "version": "0.3.8",
+    "version": "0.4.0",
     "description": "Portable Windows desktop app for quick access to text snippets",
     "homepage": "https://github.com/ruslan-rv-ua/quick-snippets",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ruslan-rv-ua/quick-snippets/releases/download/v0.3.8/quick-snippets-0.3.8-windows-x64.zip",
-            "hash": "dbe0f231c94b1e0bcf0094b2b9243a06692e472eaed9114a858a2698b9c56f38"
+            "url": "https://github.com/ruslan-rv-ua/quick-snippets/releases/download/v0.4.0/quick-snippets-0.4.0-windows-x64.zip",
+            "hash": "e8374dbfb0a4a7bbaf02754492fb46f54749d512cb8bf5242109a2ccf990bf0d"
         }
     },
     "bin": "quick-snippets.exe",
