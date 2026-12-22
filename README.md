@@ -157,6 +157,26 @@ scoop install revisor
 
 ---
 
+### [FlyClip](https://github.com/ruslan-rv-ua/FlyClip)
+
+Plain-text clipboard sync between Windows and Android over your local network, without a separate Android app. On the phone it works as a plugin for the [SandFly](https://github.com/aaron-gh/SandFly) screen reader.
+
+**Key features:**
+- Three phone commands to bind to gestures or keys: Send to PC, Get from PC, and Paste from PC
+- First pairing over Wi-Fi with a 4-digit code or a QR code: the phone gets a plugin that is already set up
+- No background service on the phone: the plugin loads only when you use it
+- Lives in the system tray; its settings page opens only on your own PC and is built for NVDA, JAWS and Narrator
+- Interface in English and Ukrainian
+- Portable — one executable; everything it saves lives in a `data` folder beside it and survives updates
+
+Traffic on the local network is not encrypted yet, so use it only on a trusted home network.
+
+```powershell
+scoop install flyclip
+```
+
+---
+
 ## Update all apps
 
 ```powershell
