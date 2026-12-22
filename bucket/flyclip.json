@@ -11,7 +11,7 @@
         "'notes' names no firewall command on purpose: scoop wraps long lines with real line",
         "breaks, and New-NetFirewallRule cut off after '-Action Allow' would let everything in."
     ],
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Plain-text clipboard sync between Windows and Android over the local network, through a plugin for the SandFly screen reader",
     "homepage": "https://github.com/ruslan-rv-ua/FlyClip",
     "license": "MIT",
@@ -26,8 +26,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ruslan-rv-ua/FlyClip/releases/download/v0.1.0/FlyClip-v0.1.0-x64.exe#/FlyClip.exe",
-            "hash": "d7aad4590fcbcc1615e8e6bedfe45dd43155b0d5b8095f8ce65a745a2e299647"
+            "url": "https://github.com/ruslan-rv-ua/FlyClip/releases/download/v0.1.1/FlyClip-v0.1.1-x64.exe#/FlyClip.exe",
+            "hash": "c4dd7051c6c8774d08a5af3af5f105bc2717e085273b2d5433df4d1d3a7754c7"
         }
     },
     "bin": "FlyClip.exe",
