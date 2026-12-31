@@ -1,0 +1,50 @@
+{
+    "##": [
+        "The live manifest. Written by hand for 0.1.0; bumped after that by this bucket's own",
+        "Excavator, which reads the checkver and autoupdate fields below. Excavator changes",
+        "versions and hashes only: other changes to the manifest are made here by hand.",
+        "",
+        "GlanceView is released as a zip without a folder inside, so 'extract_dir' is not needed,",
+        "and the exe has the same name in every version.",
+        "",
+        "GlanceView reads glanceview.ini also from the folder 'config' beside the exe and never",
+        "writes it. 'persist' keeps the whole folder and not the single file: scoop links a single",
+        "file with a hard link, which breaks when an editor saves by replacing the file.",
+        "",
+        "autoupdate takes the hash from the .sha256 file beside the zip on the release page."
+    ],
+    "version": "0.1.0",
+    "description": "Fast, minimal image viewer with instant press-and-hold zoom",
+    "homepage": "https://github.com/ruslan-rv-ua/GlanceView",
+    "license": "MIT",
+    "notes": [
+        "Settings are optional: put them into glanceview.ini in this folder:",
+        "$persist_dir\\config",
+        "https://github.com/ruslan-rv-ua/GlanceView#settings"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ruslan-rv-ua/GlanceView/releases/download/v0.1.0/GlanceView-0.1.0-x64.zip",
+            "hash": "5d7f661e1c2fec1cd5bd6381f3ae668874567b090c941054f252f6e8114a1f91"
+        }
+    },
+    "bin": "GlanceView.exe",
+    "shortcuts": [
+        [
+            "GlanceView.exe",
+            "GlanceView"
+        ]
+    ],
+    "persist": "config",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ruslan-rv-ua/GlanceView/releases/download/v$version/GlanceView-$version-x64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}

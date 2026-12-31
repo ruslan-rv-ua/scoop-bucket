@@ -177,6 +177,23 @@ scoop install flyclip
 
 ---
 
+### [GlanceView](https://github.com/ruslan-rv-ua/GlanceView)
+
+A fast, minimal image viewer for Windows. Opens a photo in fullscreen at once and zooms in while you hold the mouse button.
+
+**Key features:**
+- Press-and-hold zoom: hold the left mouse button to enlarge the photo at the cursor, move to look around, release to see the whole photo again
+- Opens a file or a folder and moves through the images with the wheel or the keyboard
+- No splash screen, panels or toolbars; `Esc` closes it at once
+- JPEG, PNG, BMP, GIF, TIFF and ICO; WebP and AVIF with the Windows codec for them
+- Portable — one executable of less than 500 KB; optional settings live in `config\glanceview.ini` and survive updates
+
+```powershell
+scoop install glanceview
+```
+
+---
+
 ## Update all apps
 
 ```powershell
